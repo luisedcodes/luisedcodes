@@ -10,7 +10,7 @@ Always learning, exploring new technologies and improving my skills.
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/luis-eduardo-3904013b6/">
-  <img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn">
+  <img src="![Linktree](https://img.shields.io/badge/linktree-%231de9b6.svg?style=for-the-badge&logo=linktree&logoColor=white" alt="LinkedIn">
 </a>
 
 ### Technologies & Tools
