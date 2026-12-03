@@ -6,7 +6,7 @@
 Always learning, exploring new technologies and improving my skills.
 
 <a href="mailto:luisdudueduardo08@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail">
+  <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" alt="Gmail">
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/luis-eduardo-3904013b6/">
