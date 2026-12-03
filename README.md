@@ -10,11 +10,19 @@ Always learning, exploring new technologies and improving my skills.
 <br>
 
 <a href="mailto:luisdudueduardo08@gmail.com">
-  <img src="./images/Gmail.png" width="22" alt="Email">
+  <img src="./images/Gmail-Light.svg" width="24" alt="Email">
 </a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/luis-eduardo-3904013b6/">
-  <img src="./images/LinkedIn.png" width="22" alt="LinkedIn">
+  <img src="./images/LinkedIn.svg" width="24" alt="LinkedIn">
 </a>
+
+</div>
+
+---
+
+### Technologies & Tools
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github" />
 
 </div>
