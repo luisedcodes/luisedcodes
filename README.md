@@ -15,4 +15,4 @@ Always learning, exploring new technologies and improving my skills.
 
 ### Technologies & Tools
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,mysql" />
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,mysql"/>
