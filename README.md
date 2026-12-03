@@ -5,22 +5,13 @@
 
 Always learning, exploring new technologies and improving my skills.
 
-<table>
-  <tr>
-    <td>
-      <a href="mailto:luisdudueduardo08@gmail.com">
-        <img src="./images/Gmail-Light.svg" width="26" align="center">
-        <span> Email</span>
-      </a>
-    </td>
-    <td>
-      <a href="https://www.linkedin.com/in/luis-eduardo-3904013b6/">
-        <img src="./images/LinkedIn.svg" width="26" align="center">
-        <span> LinkedIn</span>
-      </a>
-    </td>
-  </tr>
-</table>
+<a href="mailto:luisdudueduardo08@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail">
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/luis-eduardo-3904013b6/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
 
 ### Technologies & Tools
 
